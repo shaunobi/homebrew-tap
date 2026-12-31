@@ -1,6 +1,6 @@
 cask "sudora" do
-  version "20261231.195037"
-  sha256 "ce84b201f7aba48a064a67234cf9bdb37632c2c4c91d5b31b1bac8eea0906946"
+  version "20261231.201206"
+  sha256 "9c71f7a899330d80ee7e8598cef4c125a8e4b11812eeef1ccccbfe39dca36834"
 
   url "https://github.com/shaunobi/sudora/releases/download/#{version}/Sudora.dmg"
   name "Sudora"
